@@ -9,11 +9,11 @@
   <a href="mailto:leandroferreirasilva857@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFFFFF"></a>
 </p>
 
-### 01 / About
+### About
 
 Computer Science undergraduate at the **Federal University of Paraíba (UFPB)**, focused on data engineering and applied machine learning.
 
-My current work includes computer vision research at **CortechX** and data engineering training through the **AI/R Fellowship**.
+My current work includes computer vision research at **CortechX**, with an emphasis on applied machine learning and data systems.
 
 ```yaml
 focus:
@@ -26,7 +26,7 @@ currently_learning:
   - Apache Airflow
 ```
 
-### 02 / Technology stack
+### Technology stack
 
 **Data & Machine Learning**
 
@@ -56,7 +56,7 @@ currently_learning:
   <img alt="AWS" src="https://img.shields.io/badge/AWS-18181B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=E4E4E7">
 </p>
 
-### 03 / GitHub activity
+### GitHub activity
 
 <p align="center">
   <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
