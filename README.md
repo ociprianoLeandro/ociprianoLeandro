@@ -1,48 +1,75 @@
-<h1 align="center">Leandro Cipriano</h1>
+<!-- Monochrome developer profile | Custom vector header + open-source widgets -->
 
 <p align="center">
-  <strong>Data Engineering &amp; Applied AI</strong><br>
-  Computer Science · Federal University of Paraíba (UFPB) · Brazil
+  <img src="./assets/monochrome-header.svg" width="100%" alt="Leandro Cipriano — Data Engineering and Applied AI, Computer Science at UFPB">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ciprianoleandro/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
-  <a href="mailto:leandroferreirasilva857@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=maildotru&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ciprianoleandro/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=FFFFFF"></a>
+  <a href="mailto:leandroferreirasilva857@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&amp;logo=gmail&amp;logoColor=FFFFFF"></a>
 </p>
 
----
+### 01 / About
 
-### About
+Computer Science undergraduate at the **Federal University of Paraíba (UFPB)**, focused on data engineering and applied machine learning.
 
-I'm a Computer Science undergraduate interested in data infrastructure and applied machine learning, particularly the engineering behind data pipelines and ML systems.
+My current work includes computer vision research at **CortechX** and data engineering training through the **AI/R Fellowship**.
 
-My current work includes computer vision research at **CortechX** and data engineering training through the **AI/R Fellowship**. I'm also developing my skills in cloud-based ETL, distributed data processing and workflow orchestration.
+```yaml
+focus:
+  - Data pipelines & distributed processing
+  - Applied AI & computer vision
+  - Backend systems & cloud infrastructure
+currently_learning:
+  - Apache Spark / PySpark
+  - AWS
+  - Apache Airflow
+```
 
-### Selected work
+### 02 / Technology stack
 
-**[Spike — Pose Leveling](https://github.com/ociprianoLeandro/spike-pose-leveling)**  
-Computer vision research focused on human pose estimation and movement analysis in volleyball.  
-`Python` · `OpenCV` · `Pose estimation`
-
-**[Root Finding Benchmarks](https://github.com/ociprianoLeandro/root-finding-benchmarks)**  
-Comparative analysis of five numerical root-finding algorithms, measuring convergence, execution time and computational cost.  
-`Python` · `Numerical computing` · `Benchmarking`
-
-### Technical stack
+**Data & Machine Learning**
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-171717?style=flat-square&amp;logo=python&amp;logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-171717?style=flat-square&amp;logo=postgresql&amp;logoColor=white">
-  <img alt="Pandas" src="https://img.shields.io/badge/pandas-171717?style=flat-square&amp;logo=pandas&amp;logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-171717?style=flat-square&amp;logo=docker&amp;logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-171717?style=flat-square&amp;logo=linux&amp;logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-171717?style=flat-square&amp;logo=git&amp;logoColor=white">
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-171717?style=flat-square&amp;logo=opencv&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-18181B?style=flat-square&amp;logo=python&amp;logoColor=E4E4E7">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-18181B?style=flat-square&amp;logo=postgresql&amp;logoColor=E4E4E7">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&amp;logo=postgresql&amp;logoColor=E4E4E7">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-18181B?style=flat-square&amp;logo=pandas&amp;logoColor=E4E4E7">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-18181B?style=flat-square&amp;logo=opencv&amp;logoColor=E4E4E7">
 </p>
 
-| Area | Current focus |
-| :--- | :--- |
-| Data engineering | SQL, data modeling, ETL |
-| Machine learning | Computer vision, inference, ML systems |
-| Currently learning | AWS, PySpark, Apache Airflow |
+**Software & Infrastructure**
 
+<p>
+  <img alt="Django" src="https://img.shields.io/badge/Django-18181B?style=flat-square&amp;logo=django&amp;logoColor=E4E4E7">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-18181B?style=flat-square&amp;logo=docker&amp;logoColor=E4E4E7">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-18181B?style=flat-square&amp;logo=linux&amp;logoColor=E4E4E7">
+  <img alt="Git" src="https://img.shields.io/badge/Git-18181B?style=flat-square&amp;logo=git&amp;logoColor=E4E4E7">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&amp;logo=github&amp;logoColor=E4E4E7">
+</p>
+
+**Currently exploring**
+
+<p>
+  <img alt="Apache Spark" src="https://img.shields.io/badge/Apache%20Spark-18181B?style=flat-square&amp;logo=apachespark&amp;logoColor=E4E4E7">
+  <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-18181B?style=flat-square&amp;logo=apacheairflow&amp;logoColor=E4E4E7">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-18181B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=E4E4E7">
+</p>
+
+### 03 / GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img width="100%" alt="GitHub contribution activity over the last 31 days" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ociprianoLeandro&amp;bg_color=101012&amp;color=B4B4BD&amp;title_color=E4E4E7&amp;line=E4E4E7&amp;point=FFFFFF&amp;area=true&amp;area_color=45454B&amp;border_color=343438&amp;radius=12&amp;hide_title=true&amp;height=260&amp;days=31">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img width="495" alt="GitHub total contributions and streak statistics" src="https://streak-stats.demolab.com/?user=ociprianoLeandro&amp;theme=dark&amp;background=101012&amp;border=343438&amp;ring=E4E4E7&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;currStreakLabel=E4E4E7&amp;sideNums=E4E4E7&amp;sideLabels=B4B4BD&amp;dates=A1A1AA&amp;stroke=343438&amp;border_radius=12">
+  </a>
+</p>
+
+<p align="center">
+  <sub>LEANDRO CIPRIANO &nbsp; / &nbsp; BRAZIL &nbsp; / &nbsp; DATA ENGINEERING &amp; AI</sub>
+</p>
